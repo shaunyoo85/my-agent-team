@@ -1,0 +1,14 @@
+{
+  "name": "my-agent-team",
+  "description": "Plug-and-play engineering subagent team for any tech stack.",
+  "owner": {
+    "name": "Shaun Yoo"
+  },
+  "plugins": [
+    {
+      "name": "dev-squad",
+      "source": "./plugins/dev-squad",
+      "description": "Spawns and manages Design, Coding, Unit Testing, Code Review, and QA subagents."
+    }
+  ]
+}
