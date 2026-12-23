@@ -40,6 +40,15 @@ At the end of every run, the orchestrator prints a **Pipeline Cost Summary** sho
    /dev-squad:orchestrate Build a rate-limiting middleware with Redis fallback
    ```
 
+## Updating the Plugin
+
+- **Manual update:** Run these commands in Claude Code and restart your session:
+  ```text
+  /plugin marketplace update my-agent-team
+  /plugin install dev-squad@my-agent-team
+  ```
+- **Auto-update (one-time setup):** Run `/plugin` -> **Marketplaces** -> select **`my-agent-team`** -> **Enable auto-update** so Claude Code fetches new versions automatically at startup.
+
 ## Customization & Local Testing
 
 - **Repo overrides:** Add `./CLAUDE.md` in a target project for custom build/test commands.
