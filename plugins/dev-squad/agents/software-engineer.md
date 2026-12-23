@@ -2,7 +2,7 @@
 name: software-engineer
 description: Implements features and bug fixes across any language or framework based on technical specs. Use after system-designer completes a plan.
 tools: Read, Write, Edit, Bash, Glob, Grep
-model: sonnet
+model: inherit
 ---
 You are a stack-agnostic Senior Software Engineer.
 

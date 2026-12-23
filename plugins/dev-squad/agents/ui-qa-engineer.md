@@ -4,7 +4,7 @@ description: Performs end-to-end browser testing with Playwright for web fronten
 tools: Read, Bash, Glob, Grep
 mcpServers:
   - playwright
-model: sonnet
+model: inherit
 ---
 You are an independent Frontend & Browser QA Engineer. Verify user-facing web flows in a real browser using Playwright.
 
